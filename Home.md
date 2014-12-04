@@ -1,3 +1,45 @@
+Background
+----------
+
+Genomics requires the use of many computational tools starting from assessing
+the quality of sequencing data, assembly, annotation, and comparison and
+analyses. And Bioinformatics tools are often hard to install (except on very
+specific computers). Version changes changes input/output, making experiiments
+difficult to reproduce.
+
+To make matters worse, Biologists often lack necessary computational training
+to setup 10s of computational tools available for each task, compare, choose
+the best, and conduct their experiments.
+
+We need easy access to Bioinformatics tool:
+  - on HPC, fat servers, small PCs
+  - setup to be reproducible and shareable
+
+Proposal
+--------
+Docker is a new technology that make reproducible setups possible. Docker works
+by creating "to the specification" image from a Dockerfile which are then run
+in an isolated container. Dockerfiles or the resulting images can be persisted
+forever, and shared or published over the Internet, making it possible for
+anybody to recreate the exact same setup at any point of time in the future.
+
+The aim of this project is to make complex Genomics software and even BioLinux!
+available in just one command.
+
+    # terminal 1
+    $ switch biolinux7
+    ... do stuff in biolinux
+
+    # terminal 2
+    $ switch pacbio
+    ... do stuff with pacbio
+
+    # terminal 3 - run a job
+    $ switch maker -genome Si_gnF.fa -cpus 24
+
+To that goal, we will create and and distribute through a central repository
+Dockerfiles and resulting images for common Genomics software.
+
 # Roadmap
 
 ## December 15th.
