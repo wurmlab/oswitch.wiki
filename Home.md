@@ -10,3 +10,5 @@
 
 - Running out of space on the Virtualbox image on Mac.
   - I just recreated image with 100GB: `boot2docker -s 102400 init`
+
+- On Linux, should add user to `docker` group during setup or user will have to use sudo to run switch. And also so that we can get correct uid and $HOME within switch.
